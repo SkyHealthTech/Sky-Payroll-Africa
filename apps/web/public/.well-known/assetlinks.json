@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ca.skyhealthtech.payroll",
+      "sha256_cert_fingerprints": [
+        "C2:18:80:9B:D4:BC:A3:10:73:49:14:AA:D5:E7:56:1D:CF:F8:0E:DA:04:92:19:F8:58:8E:2A:58:20:AA:82:1E"
+      ]
+    }
+  }
+]

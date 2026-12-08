@@ -1,0 +1,33 @@
+{
+  "name": "sky-payroll",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:encryption": "node lib/crypto/field-encryption.test.mjs",
+    "backfill:encrypt": "node scripts/backfill-field-encryption.mjs"
+  },
+  "dependencies": {
+    "@skycoin/payroll-calc": "^0.1.0",
+    "@supabase/ssr": "^0.12.5",
+    "stripe": "^17.7.0",
+    "@supabase/supabase-js": "^2.112.4",
+    "next": "16.3.3",
+    "pdf-lib": "^1.17.1",
+    "resend": "^4.0.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.3",
+    "typescript": "^5"
+  }
+}

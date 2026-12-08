@@ -1,0 +1,66 @@
+{
+  "name": "Sky Payroll",
+  "short_name": "Sky Payroll",
+  "description": "Canadian payroll processing, CRA remittances, T4 slips, and time tracking for small businesses.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-CA",
+  "id": "/",
+  "categories": ["finance", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-payroll-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-payroll-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-payroll-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-payroll-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Run payroll",
+      "short_name": "Payroll",
+      "url": "/dashboard/payroll",
+      "icons": [{ "src": "/icon-payroll-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Employees",
+      "short_name": "Team",
+      "url": "/dashboard/employees",
+      "icons": [{ "src": "/icon-payroll-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Time clock",
+      "short_name": "Time",
+      "url": "/dashboard/time",
+      "icons": [{ "src": "/icon-payroll-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

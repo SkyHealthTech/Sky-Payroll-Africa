@@ -1,0 +1,16 @@
+{
+  "country": "NG",
+  "countryName": "Nigeria",
+  "currency": "NGN",
+  "timezone": "Africa/Lagos",
+  "locale": "en-NG",
+  "dateFormat": "DD/MM/YYYY",
+  "phonePrefix": "+234",
+  "healthFinancing": [
+    "self-pay",
+    "private HMO",
+    "state health scheme",
+    "NHIA"
+  ],
+  "status": "scaffold \u2014 no live payer integration"
+}

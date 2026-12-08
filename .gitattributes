@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# GitHub Linguist: payer printouts, generated HTML and reference PDFs are
+# documentation, not application source. This keeps the repo language TypeScript
+# instead of HTML (the red dot in the GitHub repo list).
+*.html linguist-documentation
+**/printouts/** linguist-vendored
+*.pdf linguist-documentation

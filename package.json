@@ -1,0 +1,24 @@
+{
+  "name": "sky-payroll-africa",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sky Payroll Africa \u2014 Nigeria-first payroll for clinics and small businesses, built on Sky Payroll.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=@skycoin/payroll-calc",
+    "test:encryption": "npm run test:encryption --workspace=sky-payroll",
+    "backfill:encrypt": "npm run backfill:encrypt --workspace=sky-payroll",
+    "seed:generate": "node scripts/generate-tax-table-seed.mjs",
+    "dev": "npm run dev --workspace=sky-payroll",
+    "build": "npm run build --workspace=sky-payroll"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "fdir": "6.4.2"
+  }
+}

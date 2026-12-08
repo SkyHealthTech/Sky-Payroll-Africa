@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+apps/web/.next/
+apps/web/out/
+
+# Env files — never commit real secrets
+.env
+.env.local
+.env*.local
+!.env.local.example
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Vercel
+.vercel
+
+# Africa environment template (placeholders only)
+!.env.africa.example

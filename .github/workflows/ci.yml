@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  calc-engine-tests:
+    name: Payroll calc engine tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies (respects package.json overrides)
+        run: npm install
+
+      - name: Run payroll-calc test suite
+        run: npm test
+
+  web-build:
+    name: Build the web app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies (respects package.json overrides)
+        run: npm install
+
+      - name: Type-check and build apps/web
+        run: npm run build --workspace=sky-payroll
+        env:
+          # Dummy values so the build step can complete — no real services
+          # are contacted during `next build`, but these SDKs read env vars
+          # at module init time and throw if they're absent.
+          NEXT_PUBLIC_SUPABASE_URL: https://placeholder.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder-anon-key
+          SUPABASE_SERVICE_ROLE_KEY: placeholder-service-role-key
+          STRIPE_SECRET_KEY: sk_test_placeholder
